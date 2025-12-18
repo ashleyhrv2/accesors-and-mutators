@@ -3,7 +3,9 @@ package javaPack;
 public class MainBank 
 {
 	public static void main(String[] args)
+	
 	{
+		AskInfo collect = new AskInfo();
 		DisplayMain();
 	}
 	
